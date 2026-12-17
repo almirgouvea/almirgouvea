@@ -4,10 +4,19 @@
 
 # Hello everyone! It's a pleasure to have you here.
 
-The main objective of this portfolio is to demonstrate my hard skills in solving business challenges through my knowledge of Data Science. <br>
+The main objective of this portfolio is to demonstrate my hard skills in solving business challenges with Data Science and, more recently, AI Engineering: LLM systems built with retrieval, measured evaluation and observability. <br>
 
-I am developing myself to execute all stages of developing a business solution using the concepts and tools of Data Science, from knowing the business issue to publishing the model on Clouds.
+I am developing myself to execute all stages of a business solution, from understanding the business problem to serving the model or the LLM system in production.
 
+## AI Engineering Projects:
+
+### Customs Classification Assistant (RAG)
+* **Business Problem:** When an imported product is declared under the wrong tariff code, customs can hold the shipment, and the importer pays storage, fines and the duty difference. Finding the right code means reading the tariff schedule and searching past customs rulings for similar products, which is slow.
+* **Solution Strategy:** A RAG system over 256 US Customs rulings and the tariff schedule (LangChain, Postgres + pgvector, Claude Haiku 5.5, Langfuse), with held-out dev and test sets, a guard against evaluation leakage and paired statistical tests. Hybrid search with reranking, a tool-using agent and open-weight models were each measured against it and left out when they did not significantly improve it.
+* **Business Result:** 78% correct at 6 digits on a held-out test set, against 42% for the LLM alone, at $0.0008 and 5 seconds per question, with every citation checked against the rulings actually retrieved. It runs as a FastAPI service on a read-only database role and as an MCP server. See the [**live demo**](https://almirgouvea.github.io/tariff-classification-rag/).
+* **Project:** [**Tariff Classification RAG**](https://github.com/almirgouvea/tariff-classification-rag).
+
+---
 ## Data Science Projects:
 
 ### Machine Learning Regression Project
@@ -43,9 +52,9 @@ I am developing myself to execute all stages of developing a business solution u
 
 ### Curiosities about me:
 
-Professional with six years of experience working in a large company focused on information technology and services.
+Mid-Level Data Scientist at Total Express since 2022, where I built an LLM-powered document review pipeline now in production: 100+ business requirements documents evaluated, with results in 1 hour instead of about 4 for a manual review. Before that, 6 years supporting production systems at Stefanini, working in English with teams across North America, Europe, Australia and India.
 
-Solid knowledge in Understanding and solving problems, Oracle EBS and Oracle Database (creation of users, service accounts, and account changes), Prioritizing demands, and Continuous learning of new technologies.
+I am now moving my career toward AI Engineering. Fluent in English, intermediate in Spanish.
 
 * Master's degree in Rock Mechanics USP Polytechnic School.
 * Major in Mathematics through University of Franca.
